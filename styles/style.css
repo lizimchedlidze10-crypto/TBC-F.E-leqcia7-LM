@@ -1,0 +1,155 @@
+.background {
+	width: 100%;
+	height: 770px;
+	background-image: url("./../images/main1.png");
+	background-size: cover;
+
+}
+.btmclowns{
+	width: 300px;
+	height: 400px;
+	position: absolute;
+	margin: 400px 0px 0px 130px;
+}
+.tpclown {
+    width: 300px;
+    height: 400px;
+    position: absolute;
+    left: 174px;
+    top: 280px;
+
+    animation: spin 8s linear infinite;
+}
+
+.hngwoman {
+	width: 300px;
+    height: 400px;
+    position: absolute;
+    left: 40%;
+    top: 10px;
+
+    transform: translateX(-50%);
+    transform-origin: top center;
+
+    animation: swing 3s ease-in-out infinite;
+}
+.sign {
+	width: 100px;
+	height: 70px;
+	position: absolute;
+	left: 50%;
+	top: 85px;
+
+	animation: pop 5s ease-in-out infinite;
+}
+
+.el {
+	width: 130px;
+	height:120px ;
+	position: absolute;
+	left: 40%;
+	top: 80%;
+	animation: hop 4s ease-in infinite;
+}
+
+
+.second {
+	left: 20%;
+	top: 70%;
+
+	animation: hit 3s ease-in-out infinite;
+}
+.shoot {
+	width: 130px;
+	height:120px ;
+	position: absolute;
+	left: 80%;
+	top: 80%;
+	
+
+}
+
+.item {
+	width: 30px;
+	height: 30px;
+	position: absolute;
+	left: 80%;
+	top: 80%;
+	animation: shot 7s ease-in infinite;
+}
+
+@keyframes shot {
+	0% {
+		transform: translate(0px, 0px);
+	}
+
+	70% {
+		transform: translate(-170px,-200px);
+	}
+
+	100% {
+		transform: translate(-220px, 0px);
+	}
+
+
+}
+
+@keyframes hop {
+    0% {
+        transform: translate(0px, 0px);
+    }
+
+    25% {
+        transform: translate(150px, -100px);
+    }
+
+    50% {
+        transform: translate(300px, 0px);
+    }
+
+    75% {
+        transform: translate(150px, -100px);
+    }
+
+    100% {
+        transform: translate(0px, 0px);
+    }
+}
+
+@keyframes pop {
+    0% {
+        transform: translateX(-50%) scale(0);
+    }
+
+    70% {
+        transform: translateX(-50%) scale(1.2);
+    }
+
+    100% {
+        transform: translateX(-50%) scale(1);
+    }
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes swing {
+    0% {
+        transform: translateX(-50%) rotate(-20deg);
+    }
+
+    50% {
+        transform: translateX(-50%) rotate(20deg);
+    }
+
+    100% {
+        transform: translateX(-50%) rotate(-20deg);
+    }
+}
